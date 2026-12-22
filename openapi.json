@@ -4,7 +4,7 @@
     "title": "NJ Home Sale Checklist directory API",
     "version": "1.0.0",
     "summary": "Read-only search of NJ DCA-certified lead evaluation contractors.",
-    "description": "Public listing data from NJ Home Sale Checklist (https://njhomesalechecklist.com). Built only from what the site already publishes; no phone numbers, emails or street addresses (see each firm_url). A listing is not an endorsement.",
+    "description": "Public listing data from NJ Home Sale Checklist (https://njhomesalechecklist.com). Built only from what the site already publishes; no phone, emails or street addresses (see each firm_url). A listing is not an endorsement.",
     "contact": {
       "name": "NJ Home Sale Checklist",
       "url": "https://njhomesalechecklist.com/"

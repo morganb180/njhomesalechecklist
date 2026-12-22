@@ -8,7 +8,7 @@ canonical: https://njhomesalechecklist.com/privacy/
 
 Updated Nov 9, 2026. This policy covers NJ Home Sale Checklist (njhomesalechecklist.com, "we").
 
-**What changed on Nov 9, 2026:** Listings no longer publish phone numbers, email addresses or websites. A quote request connects you with up to 3 nearby DCA-certified contractors. They contact you directly.
+**What changed on Nov 9, 2026:** Listings no longer publish phone, email or website details. A quote request connects you with up to 3 nearby DCA-certified contractors. They contact you directly.
 
 **What changed on Oct 31, 2026:** NJ Home Sale Checklist now takes quote requests. We keep a copy of each quote request (the details you submit, the contractors it went to and the date) to run and improve the service. We don't sell it. The quote form also has a separate, optional box (unchecked by default) for home-sale tips and offers from NJ Home Sale Checklist; tips and offers go only to people who check the optional box. See "Tips and offers" below.
 

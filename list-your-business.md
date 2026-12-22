@@ -6,7 +6,7 @@ canonical: https://njhomesalechecklist.com/list-your-business/
 
 # List, claim, correct or remove a listing
 
-Every listing on NJ Home Sale Checklist comes from the NJ DCA List of Certified Lead Evaluation Contractors. Use this form to claim your free listing, correct a detail, ask to be added, or ask for a listing to be removed. Phone numbers, email addresses and websites are not published. A quote request connects a homeowner with up to 3 nearby contractors, and those contractors get in touch directly.
+Every listing on NJ Home Sale Checklist comes from the NJ DCA List of Certified Lead Evaluation Contractors. Use this form to claim your free listing, correct a detail, ask to be added, or ask for a listing to be removed. Phone, email and website details are not published. A quote request connects a homeowner with up to 3 nearby contractors, and those contractors get in touch directly.
 
 ## What happens next
 

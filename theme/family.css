@@ -269,3 +269,25 @@ main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .pbody h1{line-height:1.18}
 .pbody .lede{font-size:1.02rem;line-height:1.55}
 }
+
+
+/* dec22b mobile polish: >=44px tap targets in header/footer/CTAs; table horizontal-scroll cue;
+   compact sticky quote bar; full-width primary CTAs on narrow screens */
+.hdr .nav a,.hdr .hact .btn,.hdr .hact a.lnk,.menu summary,.menu nav a{min-height:44px}
+footer .flinks a,footer .legal a,footer .net a,footer p a{display:inline-flex;align-items:center;min-height:44px}
+.qbtn,.qprompt-btn,.qalt-btn,.qsbar-btn,.card .fcta .qbtn,main .btn{min-height:44px}
+main table,.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;
+  background-image:linear-gradient(to right,#fff,#fff),linear-gradient(to left,#fff,#fff),linear-gradient(to right,rgba(17,24,39,.14),rgba(17,24,39,0)),linear-gradient(to left,rgba(17,24,39,.14),rgba(17,24,39,0));
+  background-position:left center,right center,left center,right center;
+  background-repeat:no-repeat;
+  background-size:28px 100%,28px 100%,12px 100%,12px 100%;
+  background-attachment:local,local,scroll,scroll}
+@media (max-width:760px){
+.qsbar{padding:.4rem max(.65rem,env(safe-area-inset-left)) calc(.4rem + env(safe-area-inset-bottom)) max(.65rem,env(safe-area-inset-right));gap:.5rem}
+.qsbar-note{font-size:.8rem;line-height:1.2}
+body.has-qsbar{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+}
+@media (max-width:640px){
+.qprompt .qprompt-btn,.qalt .qalt-btn,.card .fcta .qbtn,main .btn:not(.light){display:flex;width:100%;justify-content:center}
+footer .flinks a{min-height:44px}
+}

@@ -16,7 +16,7 @@ Lead evaluation contractor listings come from the NJ Department of Community Aff
 ## What we don't verify
 
 * Workmanship, prices, insurance or availability.
-* Google ratings shown on a card (retrieved 2026-10-30). They are not part of the DCA record. Phone numbers, email addresses and websites are not published.
+* Google ratings shown on a card (retrieved 2026-10-30). They are not part of the DCA record. Phone, email and website details are not published.
 
 ## Corrections
 

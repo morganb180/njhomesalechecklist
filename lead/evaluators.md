@@ -1,6 +1,6 @@
 ---
 title: "All 181 NJ Lead Evaluation Contractors A-Z | NJ Home Sale Checklist"
-description: "All 181 NJ DCA-certified lead evaluation contractors A-Z, each with a profile: cert number, expiry, address and phone from the DCA list."
+description: "All 181 NJ DCA-certified lead evaluation contractors A-Z, each with a profile: cert number, expiry and address from the DCA list."
 canonical: https://njhomesalechecklist.com/lead/evaluators/
 ---
 
