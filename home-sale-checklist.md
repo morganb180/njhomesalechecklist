@@ -6,9 +6,11 @@ canonical: https://njhomesalechecklist.com/home-sale-checklist/
 
 # New Jersey home-sale compliance checklist
 
-> Last updated 2026-10-13. Checked against the official sources listed at the end of this page.
+> Last updated 2026-12-21. Checked against the official sources listed at the end of this page.
 
 Reviewed by NJ Home Sale Checklist staff
+
+To sell a home in New Jersey, the seller of a one- or two-family home generally needs a smoke alarm and carbon monoxide alarm certificate, and a home served by a private well needs well water test results under the Private Well Testing Act. Many towns also require their own certificate of occupancy or continued-occupancy inspection before a sale. Radon testing and oil tank sweeps are not required by state law but are common buyer inspections, and sellers of most homes built before 1978 must give the federal lead-based paint disclosure and buyers a 10-day opportunity to test.
 
 | Item | Required? | Who does it | Guide |
 | --- | --- | --- | --- |
@@ -28,6 +30,22 @@ Statewide: the smoke/CO alarm certificate for 1-2 family homes, and well test re
 **Is a radon or oil tank inspection required?**
 
 Not by state law. Both are common buyer inspections.
+
+**Is a smoke and CO certificate required to sell a house in NJ?**
+
+Yes, for one- and two-family homes. Before a one- or two-family home or attached single-family home is sold, leased or otherwise changes occupants, it needs a smoke alarm and carbon monoxide alarm certificate, usually issued by the town's fire official or fire district.
+
+**Does a NJ home with a private well need a well test before it is sold?**
+
+Yes. Under the Private Well Testing Act, a contract to sell a property whose drinking water comes from a private well must require the water to be tested, and closing can't happen until both buyer and seller have received and reviewed the results.
+
+**Does every NJ town require a certificate of occupancy to sell a home?**
+
+No. Town certificate of occupancy or continued-occupancy requirements depend on the town, for example Newark's continued certificate of compliance and Hamilton's certificate of occupancy. Check with your town's code or housing office.
+
+**What lead paint rules apply when selling a NJ home?**
+
+For most homes built before 1978, the federal rule requires the seller to give the lead-based paint disclosure and the buyer a 10-day opportunity to have a lead inspection or risk assessment. Rentals have separate lead-safe certification rules.
 
 General information, not legal advice. Retrieved 2026-10-12.
 
