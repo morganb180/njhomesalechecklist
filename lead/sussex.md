@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Sussex County, NJ"
-description: "3 NJ DCA-certified lead evaluation contractors based in Sussex County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "3 NJ DCA-certified lead evaluation contractors based in Sussex County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/sussex/
 ---
 

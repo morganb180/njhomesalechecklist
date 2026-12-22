@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Passaic County, NJ"
-description: "8 NJ DCA-certified lead evaluation contractors based in Passaic County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "8 NJ DCA-certified lead evaluation contractors based in Passaic County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/passaic/
 ---
 

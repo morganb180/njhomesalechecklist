@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Atlantic County, NJ"
-description: "2 NJ DCA-certified lead evaluation contractors based in Atlantic County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "2 NJ DCA-certified lead evaluation contractors based in Atlantic County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/atlantic/
 ---
 

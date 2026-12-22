@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Burlington County, NJ"
-description: "10 NJ DCA-certified lead evaluation contractors based in Burlington County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "10 NJ DCA-certified lead evaluation contractors based in Burlington County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/burlington/
 ---
 

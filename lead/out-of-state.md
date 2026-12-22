@@ -1,6 +1,6 @@
 ---
 title: "Out-of-State NJ Lead Evaluation Contractors"
-description: "24 NJ DCA-certified lead evaluation contractors based outside New Jersey, with cert numbers, expiry dates and phone numbers."
+description: "24 NJ DCA-certified lead evaluation contractors based outside New Jersey, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/out-of-state/
 ---
 

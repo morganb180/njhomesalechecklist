@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Union County, NJ"
-description: "13 NJ DCA-certified lead evaluation contractors based in Union County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "13 NJ DCA-certified lead evaluation contractors based in Union County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/union/
 ---
 

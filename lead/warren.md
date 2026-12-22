@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Warren County, NJ"
-description: "5 NJ DCA-certified lead evaluation contractors based in Warren County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "5 NJ DCA-certified lead evaluation contractors based in Warren County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/warren/
 ---
 

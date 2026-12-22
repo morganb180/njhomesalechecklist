@@ -416,7 +416,7 @@
               "null"
             ],
             "format": "uri",
-            "description": "Public listing page (has phone/contact details where published)."
+            "description": "Public listing page (address, contact name and DCA certification details; no phone, email or website)."
           },
           "quote_url": {
             "type": [

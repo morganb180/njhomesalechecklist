@@ -255,3 +255,17 @@ div.card[id]>.muted:last-child{line-height:2}div.card[id]>.muted:last-child a{di
 
 /* network-parity 2026-10-31: let the site name wrap instead of clipping on phones */
 @media (max-width:480px){.hdr .logo{font-size:.92rem;line-height:1.15;white-space:normal;min-width:0;overflow:visible}}
+
+/* dec22 mobile UX: long source URLs must wrap instead of widening the page; tables scroll inside their box;
+   header quote button meets the 44px touch target on phones; buttons in a row stack full-width on narrow screens */
+main a,footer a,.pbody a{overflow-wrap:anywhere}
+main table,.tablewrap{max-width:100%}
+.tablewrap{overflow-x:auto}
+@media (max-width:640px){
+.hdr .hact .btn{min-height:44px;min-width:44px;padding:.45rem .85rem}
+main table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.btnrow,.qalt,.card .fcta{flex-direction:column;align-items:stretch}
+.btnrow .btn,.qalt .qalt-btn,.card .fcta .qbtn{width:100%;justify-content:center}
+.pbody h1{line-height:1.18}
+.pbody .lede{font-size:1.02rem;line-height:1.55}
+}

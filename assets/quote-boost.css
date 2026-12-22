@@ -32,3 +32,6 @@
 }
 @media (prefers-reduced-motion:no-preference){.qsbar{transition:transform .2s ease,visibility .2s}}
 @media print{.qsbar{display:none!important}}
+/* dec22: guides hub quotes CTA */
+.guides-cta{margin:.4rem 0 1.1rem}
+@media (max-width:640px){.guides-cta .qprompt-btn{display:flex;width:100%}}

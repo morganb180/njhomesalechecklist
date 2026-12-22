@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Essex County, NJ"
-description: "14 NJ DCA-certified lead evaluation contractors based in Essex County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "14 NJ DCA-certified lead evaluation contractors based in Essex County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/essex/
 ---
 

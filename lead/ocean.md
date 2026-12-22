@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Ocean County, NJ"
-description: "10 NJ DCA-certified lead evaluation contractors based in Ocean County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "10 NJ DCA-certified lead evaluation contractors based in Ocean County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/ocean/
 ---
 

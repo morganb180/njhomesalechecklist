@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Morris County, NJ"
-description: "15 NJ DCA-certified lead evaluation contractors based in Morris County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "15 NJ DCA-certified lead evaluation contractors based in Morris County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/morris/
 ---
 

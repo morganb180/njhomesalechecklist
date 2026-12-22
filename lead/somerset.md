@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Somerset County, NJ"
-description: "6 NJ DCA-certified lead evaluation contractors based in Somerset County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "6 NJ DCA-certified lead evaluation contractors based in Somerset County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/somerset/
 ---
 

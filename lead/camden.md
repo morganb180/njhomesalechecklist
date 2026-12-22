@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Camden County, NJ"
-description: "12 NJ DCA-certified lead evaluation contractors based in Camden County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "12 NJ DCA-certified lead evaluation contractors based in Camden County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/camden/
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Gloucester County, NJ"
-description: "4 NJ DCA-certified lead evaluation contractors based in Gloucester County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "4 NJ DCA-certified lead evaluation contractors based in Gloucester County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/gloucester/
 ---
 

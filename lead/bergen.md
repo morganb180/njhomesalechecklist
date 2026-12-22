@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Bergen County, NJ"
-description: "21 NJ DCA-certified lead evaluation contractors based in Bergen County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "21 NJ DCA-certified lead evaluation contractors based in Bergen County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/bergen/
 ---
 

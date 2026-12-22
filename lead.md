@@ -1,6 +1,6 @@
 ---
 title: "NJ Certified Lead Evaluation Contractors by County"
-description: "Browse NJ DCA-certified lead evaluation contractors by county, with certification numbers, expiry dates and phone numbers from the official DCA list."
+description: "Browse NJ DCA-certified lead evaluation contractors by county, with certification numbers, expiry dates and listed addresses from the official DCA list."
 canonical: https://njhomesalechecklist.com/lead/
 ---
 

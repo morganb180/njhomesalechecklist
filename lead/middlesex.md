@@ -1,6 +1,6 @@
 ---
 title: "Lead Evaluation Contractors in Middlesex County, NJ"
-description: "11 NJ DCA-certified lead evaluation contractors based in Middlesex County, NJ, with cert numbers, expiry dates and phone numbers."
+description: "11 NJ DCA-certified lead evaluation contractors based in Middlesex County, NJ, with cert numbers, expiry dates and listed addresses."
 canonical: https://njhomesalechecklist.com/lead/middlesex/
 ---
 
