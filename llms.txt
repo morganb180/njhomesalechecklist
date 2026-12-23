@@ -12,11 +12,11 @@ It is for New Jersey sellers, buyers, agents and closing attorneys. Listings: NJ
 - [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/): statewide rules; required before a 1-2 family home is sold, leased or changes occupants, who issues it, state default fees $45/$90/$161
 - [NJ Smoke & CO Certificate by Town](https://njhomesalechecklist.com/smoke-co-certificate/towns/): town pages
 - [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): the sale contract must require the test; closing waits until buyer and seller receive, review and sign for the results; a failed test does not block the sale; NJDEP cost estimate $1,200–$1,500; prior results valid 1 year (coliform 6 months); landlords test every 5 years
-- [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/)
-- [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/)
+- [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): NJ doesn't require a radon test to sell a home, but buyers commonly test during the inspection period; businesses that test for or mitigate radon must be NJDEP-certified (N.J.A.C. 7:28-27)
+- [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): no NJ law requires an oil tank sweep at sale; removing or abandoning an underground heating-oil tank in place must be done by a NJDEP-certified UST closure firm (N.J.A.C. 7:14B)
 
 ## Directory
-- [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): DCA-certified lead evaluation contractors by county
+- [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): DCA-certified lead evaluation contractors by county; NJ requires lead-safe certification inspections of most pre-1978 rental units at tenant turnover, and lead inspections are optional for most owner-occupied sales
 - [All lead evaluators A-Z](https://njhomesalechecklist.com/lead/evaluators/): 181 DCA-certified lead evaluation contractors, each with a profile page
 
 ## Get free quotes
@@ -26,6 +26,7 @@ It is for New Jersey sellers, buyers, agents and closing attorneys. Listings: NJ
 - [About NJ Home Sale Checklist](https://njhomesalechecklist.com/about/)
 - [About Our Data](https://njhomesalechecklist.com/about-our-data/): sources, terms, failures
 - [How We Verify Listings](https://njhomesalechecklist.com/how-we-verify/): verification steps and dates
+- [How We Make Money](https://njhomesalechecklist.com/how-we-make-money/): how the site is funded
 - [List, Claim, Correct or Remove a Listing](https://njhomesalechecklist.com/list-your-business/)
 - [Contact](https://njhomesalechecklist.com/contact/)
 - [Privacy Policy](https://njhomesalechecklist.com/privacy/)
