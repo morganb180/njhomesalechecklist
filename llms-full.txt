@@ -8,10 +8,10 @@ It is for New Jersey sellers, buyers, agents and closing attorneys. Listings: NJ
 - [New Jersey home sale guides](https://njhomesalechecklist.com/guides/): all guides in one place
 
 ## Checklist & guides
-- [New Jersey Home Sale Checklist: Inspections & Certificates](https://njhomesalechecklist.com/home-sale-checklist/): hub; what a NJ seller needs (smoke/CO certificate for 1-2 family homes, PWTA well test if on a private well, town CO/CCO where required) and which inspections are optional
-- [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/): statewide rules; required before a 1-2 family home is sold, leased or changes occupants, who issues it, state default fees $45/$90/$161
+- [New Jersey Home Sale Checklist: Inspections & Certificates](https://njhomesalechecklist.com/home-sale-checklist/): what is required statewide, what depends on the town and what buyers usually ask for, with who does each
+- [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/): who issues it, state fees of $45, $90 or $161 by timing, the 6-month limit and the fire extinguisher change some towns report
 - [NJ Smoke & CO Certificate by Town](https://njhomesalechecklist.com/smoke-co-certificate/towns/): town pages
-- [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): the sale contract must require the test; closing waits until buyer and seller receive, review and sign for the results; a failed test does not block the sale; NJDEP cost estimate $1,200–$1,500; prior results valid 1 year (coliform 6 months); landlords test every 5 years
+- [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): New Jersey's required well test before closing, the $1,200–$1,500 estimate, how long results last, landlord rules and where to find a certified lab
 - [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): New Jersey does not require a radon test to sell a home, but if the home has been tested the seller must give the buyer the results at contract (N.J.S.A. 26:2D-73); testers and mitigators must be NJDEP-certified (N.J.A.C. 7:28-27)
 - [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): New Jersey does not require an oil tank sweep to sell a home, but buyers, lenders and insurers often want one; removing or abandoning an underground heating-oil tank requires an NJDEP-certified closure firm (N.J.A.C. 7:14B)
 
@@ -57,12 +57,12 @@ It is for New Jersey sellers, buyers, agents and closing attorneys. Listings: NJ
 - [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): 181 NJ DCA-certified lead evaluation contractors by county; most pre-1978 rentals need a lead-safe inspection at tenant turnover, while inspections are optional for most owner-occupied sales
 
 ## Guides
-- [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/)
+- [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/): who issues it, state fees of $45, $90 or $161 by timing, the 6-month limit and the fire extinguisher change some towns report
 - [NJ Smoke & CO Certificate by Town](https://njhomesalechecklist.com/smoke-co-certificate/towns/)
-- [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): the sale contract must require the test; closing waits until buyer and seller receive, review and sign for the results; a failed test does not block the sale; NJDEP cost estimate $1,200–$1,500; prior results valid 1 year (coliform 6 months); landlords test every 5 years
+- [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): New Jersey's required well test before closing, the $1,200–$1,500 estimate, how long results last, landlord rules and where to find a certified lab
 - [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): New Jersey does not require a radon test to sell a home, but if the home has been tested the seller must give the buyer the results at contract (N.J.S.A. 26:2D-73); testers and mitigators must be NJDEP-certified (N.J.A.C. 7:28-27)
 - [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): New Jersey does not require an oil tank sweep to sell a home, but buyers, lenders and insurers often want one; removing or abandoning an underground heating-oil tank requires an NJDEP-certified closure firm (N.J.A.C. 7:14B)
-- [New Jersey Home Sale Checklist: Inspections & Certificates](https://njhomesalechecklist.com/home-sale-checklist/)
+- [New Jersey Home Sale Checklist: Inspections & Certificates](https://njhomesalechecklist.com/home-sale-checklist/): what is required statewide, what depends on the town and what buyers usually ask for, with who does each
 
 ## Town smoke/CO pages
 - [Smoke & CO Certificate in Newark, NJ: Who Issues It, Fees & Timing](https://njhomesalechecklist.com/smoke-co-certificate/newark/)

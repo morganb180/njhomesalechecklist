@@ -4,63 +4,35 @@ description: "New Jersey requires private well water testing before a home sale 
 canonical: https://njhomesalechecklist.com/well-testing/
 ---
 
-# Well water testing at a NJ home sale (PWTA)
+# Well water testing in a New Jersey sale
 
-> Last updated 2026-12-21. Checked against the official sources listed at the end of this page.
+If the home's drinking water comes from a private well, you can't close until the water is tested and both sides have signed for the results. The state estimates the test costs **$1,200–$1,500**.
 
-Reviewed by NJ Home Sale Checklist staff
+Updated Dec 25, 2026
 
-Under New Jersey's Private Well Testing Act, a contract to sell a home whose drinking water comes from a private well must require the well water to be tested, and the closing cannot occur until both the buyer and the seller have received, reviewed and signed to confirm receipt of the results. A failed test does not block the sale. NJDEP estimates the cost of the test at $1,200–$1,500, prior test results remain valid for 1 year (except coliform bacteria results, which are valid for 6 months), and landlords must test every 5 years.
+A bad result doesn't block the sale. You and the other side decide how to handle treatment.
 
-* Under the Private Well Testing Act (N.J.S.A. 58:12A-26 et seq.), a contract to sell a property whose potable water comes from a private well must require the water to be tested. Closing cannot occur until both the buyer and the seller have received, reviewed and signed to confirm receipt of the results. A failed test does not block the sale ([NJDEP PWTA](https://dep.nj.gov/privatewells/pwta/)).
-* Prior test results remain valid for 1 year, except coliform bacteria results, which are valid for 6 months.
-* Landlords must test every 5 years and give tenants the results.
-* Samples must be collected by a NJDEP-certified laboratory or its authorized representative, and analyzed by labs certified for each parameter ([NJDEP Office of Quality Assurance](https://dep.nj.gov/dsr/oqa/pwta/)).
-* Cost: NJDEP estimates the Private Well Testing Act test at **$1,200–$1,500**. Ask labs for written quotes.
+## How long results last
 
-We don't list certified drinking-water / PWTA lab yet. NJDEP publishes the official list through its own lookup tool: <https://dep.nj.gov/dsr/oqa/pwta/>. Providers can [ask to be listed](https://njhomesalechecklist.com/list-your-business/); we would verify against the official record.
+| Result | Valid for |
+| --- | --- |
+| Most tests | 1 year |
+| Coliform bacteria | 6 months |
 
-## Frequently asked questions
+Source: [NJDEP, Private Well Testing Act](https://dep.nj.gov/privatewells/pwta/).
 
-**Is well water testing required to sell a home in NJ?**
+If you rent out a home on a private well, test every 5 years and give your tenants the results.
 
-Yes, if the home's drinking water comes from a private well. Under the Private Well Testing Act, the sale contract must require the water to be tested.
+## Find a lab
 
-**Can a NJ home sale close before the well test results are in?**
+A state-certified lab or its representative must collect the sample. You can't do it yourself. Use NJDEP's [certified lab lookup](https://dep.nj.gov/dsr/oqa/pwta/) and ask for written quotes. We don't list well labs yet.
 
-No. Closing cannot occur until both the buyer and the seller have received, reviewed and signed to confirm receipt of the results.
+**Was the home built before 1978?** We connect you with up to 3 nearby NJ DCA-certified lead evaluation contractors. They contact you directly. [Get free quotes](https://njhomesalechecklist.com/quotes/)
 
-**Does a failed well test stop a NJ home sale?**
+## Related guides
 
-No. A failed test does not block the sale. The buyer and seller can decide how to handle treatment or other steps.
+- [New Jersey home sale checklist](https://njhomesalechecklist.com/home-sale-checklist/)
+- [Smoke and CO certificate](https://njhomesalechecklist.com/smoke-co-certificate/)
+- [Radon](https://njhomesalechecklist.com/radon/)
 
-**How much does a Private Well Testing Act test cost?**
-
-NJDEP estimates the cost of a Private Well Testing Act test at $1,200–$1,500. Ask labs for written quotes.
-
-**How long are prior well test results valid for a NJ home sale?**
-
-Prior test results remain valid for 1 year, except coliform bacteria results, which are valid for 6 months.
-
-**How often must NJ landlords test a private well?**
-
-Landlords must test every 5 years and give tenants the results.
-
-**Who can collect and analyze well water samples under the PWTA?**
-
-Samples must be collected by a NJDEP-certified laboratory or its authorized representative, and analyzed by labs certified for each parameter.
-
-## Sources
-
-- [NJDEP PWTA](https://dep.nj.gov/privatewells/pwta/)
-- [NJDEP Office of Quality Assurance](https://dep.nj.gov/dsr/oqa/pwta/)
-
-## Where can I find a DCA-certified lead evaluation contractor in NJ?
-
-Browse NJ DCA-certified lead evaluation contractors by county below, or see the full county list.
-
-[All counties](https://njhomesalechecklist.com/lead/) · [Bergen County](https://njhomesalechecklist.com/lead/bergen/) · [Morris County](https://njhomesalechecklist.com/lead/morris/) · [Essex County](https://njhomesalechecklist.com/lead/essex/) · [Union County](https://njhomesalechecklist.com/lead/union/) · [Camden County](https://njhomesalechecklist.com/lead/camden/) · [Middlesex County](https://njhomesalechecklist.com/lead/middlesex/)
-
-## Where can I find my town's smoke and CO certificate rules?
-
-[All town guides](https://njhomesalechecklist.com/smoke-co-certificate/towns/)
+Sources are linked where they are used. General information, not legal advice.
