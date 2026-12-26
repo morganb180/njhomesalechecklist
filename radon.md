@@ -6,56 +6,29 @@ canonical: https://njhomesalechecklist.com/radon/
 
 # Radon in a New Jersey home sale
 
-> Last updated 2026-12-23. Checked against the official sources listed at the end of this page.
+New Jersey doesn't require a radon test to sell a home, but buyers commonly test during the inspection period.
 
-Reviewed by NJ Home Sale Checklist staff
+Updated Dec 25, 2026
 
-* NJ doesn't require a radon test to sell a home, but buyers commonly test during the inspection period.
-* Businesses that test for or mitigate radon must be certified by NJDEP (N.J.A.C. 7:28-27). Ask for the business's and the individual's DEP certification numbers ([NJDEP Radon Business Certification](https://dep.nj.gov/rpp/radon/radon_bus/); Radon Section 800-648-0394).
-* DIY kits should carry a NJ certification number starting with MEB9 (NJDEP).
-* Disclosure: NJ law requires that radon test and mitigation information be given to the buyer (N.J.S.A. 26:2D-73) confirm with town: statute section not re-checked for this draft.
+## What the seller must share
 
-We don't list radon business yet. NJDEP publishes the official list through its own lookup tool: <https://dep.nj.gov/rpp/radon/radon_bus/>. Providers can [ask to be listed](https://njhomesalechecklist.com/list-your-business/); we would verify against the official record.
+If the home has been tested for radon, the seller must give the buyer the results and proof of any mitigation when the contract is signed ([N.J.S.A. 26:2D-73](http://statutes.laws-info.com/new-jersey/title-26/section-26-2d/26-2d-73)).
 
-## Frequently asked questions
+## Who can test
 
-**Is a radon test required to sell a home in NJ?**
+- **A professional:** Any business that tests for or fixes radon must be [certified by NJDEP](https://dep.nj.gov/rpp/radon/radon_bus/) (N.J.A.C. 7:28-27). Ask for the certification numbers of both the business and the person doing the work.
+- **You:** Choose a home kit with a New Jersey certification number that starts with MEB9.
 
-No. NJ doesn't require a radon test to sell a home, but buyers commonly test during the inspection period.
+## Find a certified business
 
-**Does a radon testing or mitigation business in NJ need to be certified?**
+Use [NJDEP's list](https://dep.nj.gov/rpp/radon/radon_bus/). We don't list radon businesses in New Jersey yet. If you run one, [ask to be listed](https://njhomesalechecklist.com/list-your-business/).
 
-Yes. Businesses that test for or mitigate radon must be certified by NJDEP (N.J.A.C. 7:28-27).
+**Was the home built before 1978?** We connect you with up to 3 nearby NJ DCA-certified lead evaluation contractors. They contact you directly. [Get free quotes](https://njhomesalechecklist.com/quotes/)
 
-**What should I ask a radon business before hiring it?**
+## Related guides
 
-Ask for the business's and the individual's DEP certification numbers.
+- [New Jersey home sale checklist](https://njhomesalechecklist.com/home-sale-checklist/)
+- [Smoke and CO certificate rules by town](https://njhomesalechecklist.com/smoke-co-certificate/towns/)
+- [Lead inspections by county](https://njhomesalechecklist.com/lead/)
 
-**How can I tell if a DIY radon test kit is certified in NJ?**
-
-DIY kits should carry a NJ certification number starting with MEB9 (NJDEP).
-
-**Where can I find NJDEP-certified radon businesses?**
-
-NJDEP publishes the official list through its own lookup tool at https://dep.nj.gov/rpp/radon/radon_bus/.
-
-## Sources
-
-- [NJDEP Radon Business Certification](https://dep.nj.gov/rpp/radon/radon_bus/)
-
-## Where can I find a DCA-certified lead evaluation contractor in NJ?
-
-Browse NJ DCA-certified lead evaluation contractors by county below, or see the full county list.
-
-[All counties](https://njhomesalechecklist.com/lead/) · [Bergen County](https://njhomesalechecklist.com/lead/bergen/) · [Morris County](https://njhomesalechecklist.com/lead/morris/) · [Essex County](https://njhomesalechecklist.com/lead/essex/) · [Union County](https://njhomesalechecklist.com/lead/union/) · [Camden County](https://njhomesalechecklist.com/lead/camden/) · [Middlesex County](https://njhomesalechecklist.com/lead/middlesex/)
-
-## Where can I find my town's smoke and CO certificate rules?
-
-[All town guides](https://njhomesalechecklist.com/smoke-co-certificate/towns/)
-
-## Related guides and quotes
-
-See the [New Jersey home sale checklist](https://njhomesalechecklist.com/home-sale-checklist/) for every inspection and certificate in a sale, and [all New Jersey home sale guides](https://njhomesalechecklist.com/guides/).
-
-Need a lead evaluation? [Get free quotes](https://njhomesalechecklist.com/quotes/): we connect you with up to 3 NJ DCA-certified lead evaluation contractors, and they contact you directly. It's free, and there's no obligation to hire.
-
+Sources are linked where they are used. General information, not legal advice.

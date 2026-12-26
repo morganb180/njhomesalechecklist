@@ -12,11 +12,11 @@ It is for New Jersey sellers, buyers, agents and closing attorneys. Listings: NJ
 - [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/): statewide rules; required before a 1-2 family home is sold, leased or changes occupants, who issues it, state default fees $45/$90/$161
 - [NJ Smoke & CO Certificate by Town](https://njhomesalechecklist.com/smoke-co-certificate/towns/): town pages
 - [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): the sale contract must require the test; closing waits until buyer and seller receive, review and sign for the results; a failed test does not block the sale; NJDEP cost estimate $1,200–$1,500; prior results valid 1 year (coliform 6 months); landlords test every 5 years
-- [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): NJ doesn't require a radon test to sell a home, but buyers commonly test during the inspection period; businesses that test for or mitigate radon must be NJDEP-certified (N.J.A.C. 7:28-27)
-- [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): no NJ law requires an oil tank sweep at sale; removing or abandoning an underground heating-oil tank in place must be done by a NJDEP-certified UST closure firm (N.J.A.C. 7:14B)
+- [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): New Jersey does not require a radon test to sell a home, but if the home has been tested the seller must give the buyer the results at contract (N.J.S.A. 26:2D-73); testers and mitigators must be NJDEP-certified (N.J.A.C. 7:28-27)
+- [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): New Jersey does not require an oil tank sweep to sell a home, but buyers, lenders and insurers often want one; removing or abandoning an underground heating-oil tank requires an NJDEP-certified closure firm (N.J.A.C. 7:14B)
 
 ## Directory
-- [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): DCA-certified lead evaluation contractors by county; NJ requires lead-safe certification inspections of most pre-1978 rental units at tenant turnover, and lead inspections are optional for most owner-occupied sales
+- [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): 181 NJ DCA-certified lead evaluation contractors by county; most pre-1978 rentals need a lead-safe inspection at tenant turnover, while inspections are optional for most owner-occupied sales
 - [All lead evaluators A-Z](https://njhomesalechecklist.com/lead/evaluators/): 181 DCA-certified lead evaluation contractors, each with a profile page
 
 ## About
@@ -54,14 +54,14 @@ It is for New Jersey sellers, buyers, agents and closing attorneys. Listings: NJ
 - [Out-of-State NJ Lead Evaluation Contractors](https://njhomesalechecklist.com/lead/out-of-state/)
 
 ## Lead
-- [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): DCA-certified lead evaluation contractors by county; NJ requires lead-safe certification inspections of most pre-1978 rental units at tenant turnover, and lead inspections are optional for most owner-occupied sales
+- [NJ Certified Lead Evaluation Contractors by County](https://njhomesalechecklist.com/lead/): 181 NJ DCA-certified lead evaluation contractors by county; most pre-1978 rentals need a lead-safe inspection at tenant turnover, while inspections are optional for most owner-occupied sales
 
 ## Guides
 - [NJ Smoke & CO Alarm Certificate for Home Sales (CSACMAPFEC)](https://njhomesalechecklist.com/smoke-co-certificate/)
 - [NJ Smoke & CO Certificate by Town](https://njhomesalechecklist.com/smoke-co-certificate/towns/)
 - [NJ Private Well Testing Act (PWTA) at Home Sale](https://njhomesalechecklist.com/well-testing/): the sale contract must require the test; closing waits until buyer and seller receive, review and sign for the results; a failed test does not block the sale; NJDEP cost estimate $1,200–$1,500; prior results valid 1 year (coliform 6 months); landlords test every 5 years
-- [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): NJ doesn't require a radon test to sell a home, but buyers commonly test during the inspection period; businesses that test for or mitigate radon must be NJDEP-certified (N.J.A.C. 7:28-27)
-- [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): no NJ law requires an oil tank sweep at sale; removing or abandoning an underground heating-oil tank in place must be done by a NJDEP-certified UST closure firm (N.J.A.C. 7:14B)
+- [Radon Testing in a NJ Home Sale](https://njhomesalechecklist.com/radon/): New Jersey does not require a radon test to sell a home, but if the home has been tested the seller must give the buyer the results at contract (N.J.S.A. 26:2D-73); testers and mitigators must be NJDEP-certified (N.J.A.C. 7:28-27)
+- [Oil Tanks (USTs) in a NJ Home Sale: Sweeps & Closure](https://njhomesalechecklist.com/oil-tanks/): New Jersey does not require an oil tank sweep to sell a home, but buyers, lenders and insurers often want one; removing or abandoning an underground heating-oil tank requires an NJDEP-certified closure firm (N.J.A.C. 7:14B)
 - [New Jersey Home Sale Checklist: Inspections & Certificates](https://njhomesalechecklist.com/home-sale-checklist/)
 
 ## Town smoke/CO pages
